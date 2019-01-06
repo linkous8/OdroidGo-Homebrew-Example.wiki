@@ -9,3 +9,5 @@ _*This is not a programming tutorial and assumes you have familiarity with at le
 3. Install the GNU Image Manipulation Program (GIMP)
 
 4. You're ready to move on to the next page where we discuss preparing graphics for use in our game
+
+5. (Optional) Prior to this project, I watched and followed along this video demonstrating how to build a tetromino game in console. You may find it useful for grasping the general game logic as well as learning to  think in terms of xy offsets of a 1 dimensional data structure. https://www.youtube.com/watch?v=8OK8_tHeCIA
