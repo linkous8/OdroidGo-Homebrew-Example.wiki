@@ -15,4 +15,4 @@ The playfield of the game is represented by a 10x20 2d array of unsigned 8 bit i
 
 You can see this in action in the game function during the locking logic as well as the clear logic. In the locking logic, we use the same pieceMasks from the collision detection to determine if the piece occupies a particular space in the playField. A helper method then gets a sprite sheet ID for each block of the current piece being locked and set it's corresponding position in playField to that value.
 
-Next when we check for rows to clear, we loop the 4 rows occupied by the piece that was just locked (much like in collision detection and lockign) but this time we iterate the whole width of the x axis checking their values. If all values in a row are non-zero, it is complete and can be cleared.
+Next when we check for rows to clear, we loop the 4 rows occupied by the piece that was just locked (much like in collision detection and locking) but this time we iterate the whole width of the x axis checking their values. If all values in a row are non-zero, it is complete and can be cleared.
